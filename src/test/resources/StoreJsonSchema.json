@@ -1,0 +1,103 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string"
+    },
+    "products": {
+      "type": "array",
+      "items": [
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "integer"
+            },
+            "name": {
+              "type": "string"
+            },
+            "brand": {
+              "type": "string"
+            },
+            "price": {
+              "type": "integer"
+            },
+            "stock": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "brand",
+            "price",
+            "stock"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "integer"
+            },
+            "name": {
+              "type": "string"
+            },
+            "brand": {
+              "type": "string"
+            },
+            "price": {
+              "type": "integer"
+            },
+            "stock": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "brand",
+            "price",
+            "stock"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "integer"
+            },
+            "name": {
+              "type": "string"
+            },
+            "brand": {
+              "type": "string"
+            },
+            "price": {
+              "type": "integer"
+            },
+            "stock": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "brand",
+            "price",
+            "stock"
+          ]
+        }
+      ]
+    }
+  },
+  "required": [
+    "name",
+    "location",
+    "products"
+  ]
+}

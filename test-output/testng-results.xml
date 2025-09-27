@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-20T21:25:32 IST" name="Suite" finished-at="2025-09-20T21:25:41 IST" duration-ms="9066">
+    <groups>
+    </groups>
+    <test started-at="2025-09-20T21:25:32 IST" name="Test1" finished-at="2025-09-20T21:25:37 IST" duration-ms="5292">
+      <class name="Day8.CreateUser">
+        <test-method signature="createUser(org.testng.ITestContext)[pri:0, instance:Day8.CreateUser@7b98f307]" started-at="2025-09-20T21:25:32 IST" name="createUser" finished-at="2025-09-20T21:25:37 IST" duration-ms="5215" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@19d481b]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUser -->
+      </class> <!-- Day8.CreateUser -->
+    </test> <!-- Test1 -->
+    <test started-at="2025-09-20T21:25:37 IST" name="Test2" finished-at="2025-09-20T21:25:39 IST" duration-ms="1586">
+      <class name="Day8.GetUser">
+        <test-method signature="getUser(org.testng.ITestContext)[pri:0, instance:Day8.GetUser@2cd76f31]" started-at="2025-09-20T21:25:37 IST" name="getUser" finished-at="2025-09-20T21:25:39 IST" duration-ms="1577" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@1b69fc07]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getUser -->
+      </class> <!-- Day8.GetUser -->
+    </test> <!-- Test2 -->
+    <test started-at="2025-09-20T21:25:39 IST" name="Test3" finished-at="2025-09-20T21:25:40 IST" duration-ms="1099">
+      <class name="Day8.UpdateUser">
+        <test-method signature="updateUser(org.testng.ITestContext)[pri:0, instance:Day8.UpdateUser@1c1bbc4e]" started-at="2025-09-20T21:25:39 IST" name="updateUser" finished-at="2025-09-20T21:25:40 IST" duration-ms="1091" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@4b9fa2f]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateUser -->
+      </class> <!-- Day8.UpdateUser -->
+    </test> <!-- Test3 -->
+    <test started-at="2025-09-20T21:25:40 IST" name="Test4" finished-at="2025-09-20T21:25:41 IST" duration-ms="947">
+      <class name="Day8.DeleteUser">
+        <test-method signature="deleteUser(org.testng.ITestContext)[pri:0, instance:Day8.DeleteUser@24269709]" started-at="2025-09-20T21:25:40 IST" name="deleteUser" finished-at="2025-09-20T21:25:41 IST" duration-ms="935" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@12948e7a]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUser -->
+      </class> <!-- Day8.DeleteUser -->
+    </test> <!-- Test4 -->
+  </suite> <!-- Suite -->
+</testng-results>
